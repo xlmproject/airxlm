@@ -3,10 +3,9 @@ VERSION = "2.0.0"
 NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
 
 [DOCUMENTATION]
-ORG_NAME = "AIR TOKEN"
-ORG_URL = "https://airxlm.pages.dev/"
-ORG_LOGO = "https://airxlm.pages.dev/assets/logos/air.png"
-ORG_DESCRIPTION = "AIR TOKEN is an independent, aviation-inspired digital asset collection published for the Stellar network. The collection brings together twenty named asset codes with individual visual identity pages and direct StellarTerm market links. Asset availability and trading activity depend on the Stellar ledger and market participants."
+ORG_NAME = "AIR TOKENS"
+ORG_URL = "https://airxlm.pages.dev"
+ORG_DESCRIPTION = "AIR TOKENS is an independent, aviation-inspired digital assets collection published for the Stellar network. The collection brings together twenty named asset codes with individual visual identity pages and direct StellarTerm market links. Asset availability and trading activity depend on the Stellar ledger and market participants."
 
 [PRINCIPALS]
 
