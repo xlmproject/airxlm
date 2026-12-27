@@ -124,15 +124,6 @@ name = "JETBLUE Token"
 desc = "JETBLUE is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/JETBLUE.png"
 
-
-[[CURRENCIES]]
-code = "JETTBLUE"
-issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
-name = "JETTBLUE Token"
-desc = "JETTBLUE is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
-image = "https://airxlm.pages.dev/assets/JETTBLUE.png"
-
-
 [[CURRENCIES]]
 code = "MARTIN"
 issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
