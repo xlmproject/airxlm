@@ -1,5 +1,3 @@
-# AIR TOKEN — Stellar Info File
-VERSION = "2.0.0"
 NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
 
 [DOCUMENTATION]
@@ -7,15 +5,13 @@ ORG_NAME = "AIR TOKENS"
 ORG_URL = "https://airxlm.pages.dev"
 ORG_DESCRIPTION = "AIR TOKENS is an independent, aviation-inspired digital assets collection published for the Stellar network. The collection brings together twenty named asset codes with individual visual identity pages and direct StellarTerm market links. Asset availability and trading activity depend on the Stellar ledger and market participants."
 
-[PRINCIPALS]
-
 [[CURRENCIES]]
 code = "AIRBUS"
 issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "AIRBUS Token"
 desc = "AIRBUS is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/AIRBUS.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "AIRCANADA"
@@ -23,7 +19,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "AIRCANADA Token"
 desc = "AIRCANADA is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/AIRCANADA.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "AIRLINES"
@@ -31,7 +27,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "AIRLINES Token"
 desc = "AIRLINES is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/AIRLINES.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "ALASKA"
@@ -39,7 +35,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "ALASKA Token"
 desc = "ALASKA is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/ALASKA.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "ALLEGIANT"
@@ -47,7 +43,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "ALLEGIANT Token"
 desc = "ALLEGIANT is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/ALLEGIANT.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "BOEING"
@@ -55,7 +51,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "BOEING Token"
 desc = "BOEING is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/BOEING.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "CESSNA"
@@ -63,7 +59,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "CESSNA Token"
 desc = "CESSNA is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/CESSNA.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "DELTA"
@@ -71,7 +67,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "DELTA Token"
 desc = "DELTA is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/DELTA.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "DHL"
@@ -79,7 +75,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "DHL Token"
 desc = "DHL is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/DHL.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "EMIRATES"
@@ -87,7 +83,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "EMIRATES Token"
 desc = "EMIRATES is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/EMIRATES.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "ENVOY"
@@ -95,7 +91,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "ENVOY Token"
 desc = "ENVOY is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/ENVOY.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "FEDEX"
@@ -103,7 +99,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "FEDEX Token"
 desc = "FEDEX is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/FEDEX.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "FRONTIER"
@@ -111,7 +107,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "FRONTIER Token"
 desc = "FRONTIER is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/FRONTIER.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "GULFSTREAM"
@@ -119,7 +115,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "GULFSTREAM Token"
 desc = "GULFSTREAM is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/GULFSTREAM.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "JETBLUE"
@@ -127,7 +123,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "JETBLUE Token"
 desc = "JETBLUE is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/JETBLUE.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "MARTIN"
@@ -135,7 +131,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "MARTIN Token"
 desc = "MARTIN is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/MARTIN.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "SOUTHWEST"
@@ -143,7 +139,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "SOUTHWEST Token"
 desc = "SOUTHWEST is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/SOUTHWEST.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "SPIRIT"
@@ -151,7 +147,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "SPIRIT Token"
 desc = "SPIRIT is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/SPIRIT.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "UNITED"
@@ -159,7 +155,7 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "UNITED Token"
 desc = "UNITED is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/UNITED.png"
-status = "live"
+
 
 [[CURRENCIES]]
 code = "UPS"
@@ -167,4 +163,4 @@ issuer = "GBDGYE4ANVQH445JLAEC3EHQW2CGU4XLVQ35XYUZ26LI7TMYLERQ5JTS"
 name = "UPS Token"
 desc = "UPS is an aviation-inspired digital asset in the AIR TOKEN collection on the Stellar network. This entry identifies the requested asset code and issuer account. It does not represent equity, ownership, an airline service, a claim on an aircraft, or an endorsement by any similarly named company. Verify the asset on the public Stellar ledger and review all risks before interacting."
 image = "https://airxlm.pages.dev/assets/UPS.png"
-status = "live"
+
